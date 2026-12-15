@@ -16,7 +16,7 @@ description: Faculty, students, and alumni of the Dependable Computing Laborator
       <p class="pi-degree">{{ site.data.people.pi.degree }} · <a href="{{ site.data.people.pi.cv }}">Curriculum Vitae</a></p>
       <ul class="pi-affiliations">
         {% for item in site.data.people.pi.affiliations %}
-        <li>{% if item.url %}<a href="{{ item.url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</li>
+        <li{% if item.space_before %} class="pi-affiliation-break"{% endif %}>{% if item.url %}<a href="{{ item.url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</li>
         {% endfor %}
       </ul>
       <p class="bio">{{ site.data.people.pi.bio }}</p>

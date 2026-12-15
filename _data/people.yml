@@ -10,6 +10,7 @@ pi:
     - name: Boston University
       url: http://www.bu.edu/
     - name: Affiliated Faculty Member
+      space_before: true
     - name: Department of Computer Science
       url: http://www.bu.edu/cs/
     - name: Division of Systems Engineering
