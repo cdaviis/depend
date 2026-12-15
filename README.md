@@ -2,11 +2,7 @@
 
 Jekyll site for [Dr. Wenchao Li](https://sites.bu.edu/depend)’s Dependable Computing Laboratory at Boston University.
 
-This copy is not published. GitHub Pages on this personal account is turned off, because the public address would be `cdaviis.github.io`.
-
-Publish from a GitHub account or organization the lab owns, or from a hostname the lab controls. A project site’s address is `https://<owner>.github.io/<repository>/`, and `baseurl` in `_config.yml` has to match that path. The lab organization [BU-DEPEND-Lab](https://github.com/BU-DEPEND-Lab) would serve the site at `bu-depend-lab.github.io`, which is separate from this personal account. A university hostname can be added as a custom domain on that site. The existing lab site is [sites.bu.edu/depend](https://sites.bu.edu/depend).
-
-The Pages workflow in `.github/workflows/pages.yml` is disabled. Turn it on only after the repository lives under the publishing owner.
+Netlify builds this repository with `bundle exec jekyll build` and publishes `_site`. The public address is the Netlify site name, not `cdaviis.github.io`. GitHub Pages on this account stays off.
 
 ## Structure
 
@@ -24,7 +20,7 @@ Pages are HTML files in the project root. Shared chrome lives in `_layouts/defau
 | `_data/pictures.yml` | Photo captions. Images are in `assets/images/pictures/` |
 | `search.json` | Search index, built from the pages and `_data/` files |
 
-`_config.yml` sets `baseurl: "/depend"`. In templates, site links go through `relative_url` so they keep that prefix.
+`baseurl` in `_config.yml` is empty because the Netlify site is served from the root of its address. Templates still pass links through `relative_url`.
 
 ## Update content
 
@@ -82,4 +78,4 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Open http://127.0.0.1:4000/depend/. Jekyll rebuilds when a file is saved. Stop the server with Ctrl-C.
+Open http://127.0.0.1:4000/. Jekyll rebuilds when a file is saved. Stop the server with Ctrl-C.
