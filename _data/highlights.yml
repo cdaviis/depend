@@ -1,7 +1,7 @@
 - venue: ICML 2026
   title: "Names Don’t Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning"
   authors: İlker Işık and Wenchao Li
-  summary: A Transformer mechanism that is provably invariant to the renaming of interchangeable tokens.
+  summary: A novel Transformer-based mechanism that is provably invariant to the renaming of interchangeable tokens.
   links:
     - label: Project page
       url: https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/
@@ -9,7 +9,7 @@
 - venue: NeurIPS 2025
   title: "One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning"
   authors: Zijian Guo, İlker Işık, H. M. Sabbir Ahmad, and Wenchao Li
-  summary: A method that lets reinforcement learning agents zero-shot generalize to arbitrary linear temporal logic task specifications.
+  summary: An effective method that enables reinforcement learning agents to zero-shot generalize to arbitrary Linear Temporal Logic task specifications.
   links:
     - label: Project page
       url: https://bu-depend-lab.github.io/GenZ-LTL/
@@ -17,7 +17,7 @@
 - venue: NeurIPS 2025
   title: Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems
   authors: H. M. Sabbir Ahmad, Ehsan Sabouni, Alexander Wasilkoff, Param Budhraja, Zijian Guo, Songyuan Zhang, Chuchu Fan, Christos Cassandras, and Wenchao Li
-  summary: A hierarchical multi-agent reinforcement learning algorithm that learns high-level coordination and safe low-level policies together.
+  summary: A novel hierarchical multi-agent reinforcement learning algorithm that jointly learns high-level coordination and safe low-level policies and scales to a large number of cooperative agents.
   links:
     - label: Project page
       url: https://bu-depend-lab.github.io/HMARL-CBF/
@@ -25,7 +25,7 @@
 - venue: ICLR 2025
   title: Constraint-Conditioned Actor-Critic for Offline Safe Reinforcement Learning
   authors: Zijian Guo, Weichao Zhou, Shengao Wang, and Wenchao Li
-  summary: Offline safe reinforcement learning when safety thresholds can vary, including thresholds stricter than anything in the dataset.
+  summary: A novel approach to the challenging problem of offline safe reinforcement learning where the safety constraint thresholds can vary, including the cases where they fall below the smallest safety violations observed in the offline dataset.
   links:
     - label: Code
       url: https://github.com/BU-DEPEND-Lab/CCAC
@@ -33,28 +33,223 @@
 - venue: NeurIPS 2024
   title: "Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment"
   authors: Weichao Zhou and Wenchao Li
-  summary: A framework for task alignment in inverse reinforcement learning, and algorithms for mitigating task-reward misalignment.
+  summary: A novel theoretical framework that introduces the concept of task alignment in inverse reinforcement learning and new algorithms for mitigating task-reward misalignments.
+
+- venue: EMNLP 2024
+  title: "HyQE: Ranking Contexts with Hypothetical Query Embeddings"
+  authors: Weichao Zhou, Jiaxin Zhang, Hilaf Hasson, Anu Singh and Wenchao Li
+  summary: A new ranking method that uses LLM to generate hypothetical queries in context retrieval in Retrieval-Augmented Generation (RAG).
 
 - venue: ICML 2024
   title: Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning
-  authors: Zijian Guo, Weichao Zhou, and Wenchao Li
-  summary: Uses signal temporal logic to state the temporal rules an agent should follow, and a decision transformer to satisfy them offline.
+  authors: Zijian Guo, Weichao Zhou and Wenchao Li
+  summary: A novel framework that harnesses the expressive power of signal temporal logic (STL) to specify complex temporal rules that an agent should follow and the sequential modeling capability of Decision Transformer (DT).
   links:
     - label: Code
       url: https://github.com/BU-DEPEND-Lab/SDT
 
 - venue: TCAD 2023
   title: "POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems"
-  authors: Yixuan Wang, Weichao Zhou, Jiameng Fan, Zhilu Wang, Jiajun Li, Xin Chen, Chao Huang, Wenchao Li, and Qi Zhu
-  summary: A reachability tool for neural-network controlled systems.
+  authors: "Yixuan Wang*, Weichao Zhou*, Jiameng Fan, Zhilu Wang, Jiajun Li, Xin Chen, Chao Huang, Wenchao Li, and Qi Zhu. (* indicates equal contributions)"
+  summary: POLAR-Express is the state-of-the-art tool for reachability analysis of neural-network controlled systems.
   links:
-    - label: Tool
+    - label: Tool page
       url: https://github.com/ChaoHuang2018/POLAR_Tool
+
+- venue: AAMAS 2023
+  title: "Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations"
+  authors: Kacper Wardega, Max von Hippel, Roberto Tron, Cristina Nita-Rotaru and Wenchao Li
+  summary: This work proposes the use of a decentralized blocklist protocol (DBP) based on inter-robot accusations as a means to provide Byzantine resilience for multi-robot systems. DBP generalizes to applications not implemented via the Linear Consensus Protocol and is adaptive to the number of Byzantine robots while simultaneously reducing the required network connectivity compared with the Weighted-Mean Subsequence Reduced (W-MSR) algorithm.
+  links:
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/DBP
+
+- venue: ATVA 2022
+  title: "POLAR: A Polynomial Arithmetic Framework for Verifying Neural-Network Controlled Systems"
+  authors: Chao Huang, Jiameng Fan, Xin Chen, Wenchao Li and Qi Zhu
+  summary: POLAR is a principled framework for reachability analysis of neural-network controlled systems based on Taylor model propagation. It substantially outperforms current SOTA techniques for this problem in terms of general applicability, efficiency, and precision.
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2106.13867
+    - label: Tool page
+      url: https://github.com/ChaoHuang2018/POLAR_Tool
+
+- venue: ICML 2022
+  title: "DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck"
+  authors: Jiameng Fan and Wenchao Li
+  summary: Introduces a novel multi-view information bottleneck (MIB) objective that maximizes the mutual information between sequences of observations and sequences of representations while reducing the task-irrelevant information identified through the multi-view observations. Achieves state-of-the-art results on the DeepMind Control Suite (with videos playing in the background as visual distractors) and the Procgen Benchmark (in terms of the performance of generalizing the learned policy to unseen levels).
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2102.13268
+
+- venue: ICML 2022
+  title: A Hierarchical Bayesian Approach to Inverse Reinforcement Learning with Symbolic Reward Machines
+  authors: Weichao Zhou and Wenchao Li
+  summary: Proposes a novel reward function structure called symbolic reward machines (SRMs) and a hierarchical Bayesian approach for inferring appropriate reward outputs in the SRMs from expert demonstrations. Experimental results demonstrate significant improvements in training efficiency and the ability to generalize across different environment configurations for complex RL tasks.
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2204.09772
 
 - venue: ICLR 2022
   title: Sound and Complete Neural Network Repair with Minimality and Locality Guarantees
   authors: Feisi Fu and Wenchao Li
-  summary: A repair method for ReLU networks with guarantees on how small and how local the changes are.
+  summary: First sound and complete repair method for repairing ReLU networks with strong guarantees on minimality and locality of the resulting changes.
+
+- venue: AAAI 2022
+  title: Programmatic Reward Design by Example
+  authors: Weichao Zhou and Wenchao Li
+  summary: Reward design is a fundamental problem in reinforcement learning. We propose a novel paradigm of using programs to specify the reward function. Another major contribution of this paper is a probabilistic framework that can infer the best candidate programmatic reward function from expert demonstrations.
+
+- venue: ACSAC 2021
+  title: "MISA: Online Defense of Trojaned Models using Misattributions"
+  authors: Panagiota Kiourti, Wenchao Li, Anirban Roy, Karan Sikka and Susmit Jha
+  summary: A novel attribution-based method for detecting Trojan triggers for neural networks at inference time.
   links:
     - label: arXiv
-      url: https://arxiv.org/abs/2110.07682
+      url: https://arxiv.org/abs/2103.15918
+
+- venue: AAAI 2021
+  title: "Adversarial Training and Provable Robustness: A Tale of Two Objectives"
+  authors: Jiameng Fan and Wenchao Li
+  summary: A principled framework that combines adversarial training and provable robustness verification for training certifiably robust neural networks. Achieves state-of-the-art results for l∞ provable robustness.
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2008.06081
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/AdvIBP
+
+- venue: TCAD 2020
+  title: "Divide and Slide: Layer-Wise Refinement for Output Range Analysis of Deep Neural Networks"
+  authors: Chao Huang, Jiameng Fan, Xin Chen, Wenchao Li and Qi Zhu
+  summary: Combines propagation-based and constraint programming-based methods for output range analysis of DNNs. Achieves state-of-the-art results for l∞-norm-bounded perturbations.
+  links:
+    - label: PDF
+      url: https://ieeexplore.ieee.org/document/9211410
+
+- venue: DAC 2020
+  title: "TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning"
+  authors: Panagiota Kiourti, Kacper Wardega, Susmit Jha and Wenchao Li
+  summary: "Implanting backdoors in deep reinforcement learning agents by poisoning only 0.025% of training data. Coverage by the WIRED magazine: “Tainted Data Can Teach Algorithms the Wrong Lessons”"
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/1903.06638
+    - label: WIRED
+      url: https://www.wired.com/story/tainted-data-teach-algorithms-wrong-lessons/
+
+- venue: ICCAD 2019
+  title: Towards Verification-Aware Knowledge Distillation for Neural-Network Controlled Systems
+  authors: Jiameng Fan, Chao Huang, Wenchao Li, Xin Chen and Qi Zhu
+  summary: Verification made easier by reducing the Lipschitz constants of neural network controllers through knowledge distillation.
+  links:
+    - label: PDF
+      url: https://ieeexplore.ieee.org/document/8942059
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/ReachNNStar
+
+- venue: TECS 2019
+  title: "ReachNN: Reachability Analysis of Neural-Network Controlled Systems"
+  authors: Chao Huang, Jiameng Fan, Wenchao Li, Xin Chen and Qi Zhu
+  summary: Formal verification of neural-network controlled systems via Bernstein Polynomial approximation. Generally applicable to any Lipschitz-continuous neural network.
+  links:
+    - label: PDF
+      url: https://dl.acm.org/doi/abs/10.1145/3358228
+    - label: arXiv
+      url: https://arxiv.org/pdf/1906.10654.pdf
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/ReachNNStar
+
+- venue: ICLR 2019
+  title: Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation
+  authors: Jiameng Fan and Wenchao Li
+  summary: Formulate the state-action value function of a notion of trajectory-based safety as a candidate Lyapunov function and extend control-theoretic results to approximate its derivative using online Gaussian Process estimation.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2019/04/GP-DDPG.pdf
+
+- venue: HSCC 2019
+  title: Formal Verification of Weakly-Hard Systems
+  authors: Chao Huang, Wenchao Li and Qi Zhu
+  summary: Techniques for verifying the safety of nonlinear dynamical systems whose computation may miss deadlines under the (m, K) model.
+  links:
+    - label: PDF
+      url: https://dl.acm.org/citation.cfm?id=3311811
+
+- venue: CAV 2018
+  title: Safety-Aware Apprenticeship Learning
+  authors: Weichao Zhou and Wenchao Li
+  summary: Combines probabilistic model checking with apprenticeship learning to ensure both safety and performance in learning from demonstration.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2018/06/SafeAL.pdf
+
+- venue: TCAD 2017
+  title: "Design Automation of Cyber-Physical Systems: Challenges, Advances, and Opportunities"
+  authors: Sanjit A. Seshia, Shiyan Hu, Wenchao Li and Qi Zhu
+  summary: A survey of unique challenges, opportunities and foundational directions for the design automation of CPS.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/tcad-cps17.pdf
+
+- venue: MEMOCODE 2015
+  title: Design and Verification for Multi-Rate Distributed Systems
+  authors: Wenchao Li, Leonard Gerard and Natarajan Shankar
+  summary: Model of computation, architectural description language specification, and formal verification techniques for building high-assurance CPS.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/radl-memocode15.pdf
+
+- venue: TACAS 2014
+  title: Synthesis for Human-in-the-Loop Control Systems
+  authors: Wenchao Li, Dorsa Sadigh, S. Shankar Sastry and Sanjit A. Seshia
+  summary: Synthesizes provably safe controllers from high-level specifications with human-in-the-loop.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/hilp-tacas14.pdf
+
+- venue: CAV 2013
+  title: Polynomial-Time Verification of PCTL Properties of MDPs with Convex Uncertainties
+  authors: Alberto Puggelli, Wenchao Li, Alberto L. Sangiovanni-Vincentelli and Sanjit A. Seshia
+  summary: Verification of PTCL properties for MDPs whose transition probabilities lie in convex uncertainty sets in polynomial time.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/cmdp-cav13.pdf
+
+- venue: HOST 2012
+  title: Reverse Engineering Circuits Using Behavioral Pattern Mining
+  authors: Wenchao Li, Zach Wasson and Sanjit A. Seshia
+  summary: Deriving the high-level description of an unknown circuit given only its gate-level representation.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/revengine-host12.pdf
+
+- venue: MEMOCODE 2011
+  title: Mining Assumptions for Synthesis
+  authors: Wenchao Li, Lili Dworkin and Sanjit A. Seshia
+  summary: Finding likely missing assumptions that cause specifications to be unrealizable.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/assumemine-memocode11.pdf
+
+- venue: DAC 2010
+  title: Scalable Specification Mining for Verification and Diagnosis
+  authors: Wenchao Li, Alessandro Forin and Sanjit A. Seshia
+  summary: Efficiently mine temporal specifications from traces of millions of cycles in hardware designs and use the mined specifications to localize errors.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/specmine-dac10.pdf
+
+- venue: FMCAD 2008
+  title: "A Theory of Mutations with Applications to Vacuity, Coverage, and Fault Tolerance"
+  authors: Orna Kupferman, Wenchao Li and Sanjit A. Seshia
+  summary: A theory to study vacuity, coverage, and fault tolerance in a unified setting where mutations are applied either to the specification or to the implementation.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/mutations-fmcad08.pdf
+
+- venue: DATE 2007
+  title: Verification-guided soft error resilience
+  authors: Sanjit A. Seshia, Wenchao Li and Subhasish Mitra
+  summary: Use model checking to identify the circuit components that must be protected to reduce the overhead of adding circuit mechanisms for error resilience.
+  links:
+    - label: PDF
+      url: https://sites.bu.edu/depend/files/2017/02/vgser-date07.pdf

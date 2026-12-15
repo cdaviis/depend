@@ -3,9 +3,7 @@ description: >-
   The Dependable Computing Laboratory at Boston University develops formal
   methods and machine learning techniques for safe, reliable, and secure systems.
 url: https://cdaviis.github.io
-baseurl: "/depend-compute-site"
-lang: en
-markdown: kramdown
+baseurl: "/depend"
 permalink: pretty
 sass:
   style: compressed

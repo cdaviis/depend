@@ -5,16 +5,5 @@ description: Open-source software from the Dependable Computing Laboratory.
 
 <header class="page-header">
   <h1>Software</h1>
-  <p>Open-source code and project pages from the lab live at <a href="https://github.com/BU-DEPEND-Lab">github.com/BU-DEPEND-Lab</a>.</p>
+  <p>Open-source software: <a href="https://github.com/BU-DEPEND-Lab">https://github.com/BU-DEPEND-Lab</a></p>
 </header>
-
-<div class="section">
-  <div class="research-grid">
-    {% for repo in site.data.software %}
-    <a class="research-card research-card--link" href="{{ repo.url }}">
-      <h3>{{ repo.name }}</h3>
-      <p>{{ repo.blurb }}</p>
-    </a>
-    {% endfor %}
-  </div>
-</div>

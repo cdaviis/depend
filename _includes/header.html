@@ -2,10 +2,11 @@
   <a class="nav-brand" href="{{ '/' | relative_url }}">
     <img src="{{ '/assets/images/bu-logo.png' | relative_url }}" alt="Boston University">
     <span class="wordmark">
-      <span class="wordmark-name">Dependable Computing</span>
-      <span class="wordmark-lab">Laboratory</span>
+      <span class="wordmark-dept">Electrical &amp; Computer Engineering</span>
+      <span class="wordmark-lab">Dependable Computing Laboratory</span>
     </span>
   </a>
+  <div class="nav-end">
   <div class="nav-links">
     <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
     <a href="{{ '/people/' | relative_url }}" {% if page.url contains '/people/' %}class="active"{% endif %}>People</a>
@@ -13,5 +14,10 @@
     <a href="{{ '/software/' | relative_url }}" {% if page.url contains '/software/' %}class="active"{% endif %}>Software</a>
     <a href="{{ '/teaching/' | relative_url }}" {% if page.url contains '/teaching/' %}class="active"{% endif %}>Teaching</a>
     <a href="{{ '/pictures/' | relative_url }}" {% if page.url contains '/pictures/' %}class="active"{% endif %}>Pictures</a>
+  </div>
+  <form class="nav-search" action="{{ '/search/' | relative_url }}" method="get" role="search">
+    <label class="visually-hidden" for="site-search">Search the site</label>
+    <input id="site-search" type="search" name="q" placeholder="Search" autocomplete="off">
+  </form>
   </div>
 </nav>

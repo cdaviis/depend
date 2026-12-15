@@ -1,0 +1,58 @@
+---
+layout: null
+permalink: /search.json
+---
+{% capture home %}
+Our research spans many areas of dependable computing. In particular, we develop computational proof methods (a.k.a. formal methods) and machine learning techniques to aid the construction of safe, reliable and secure systems. Applications of our work run the gamut from electronic design automation, through multi-robot systems, to self-driving cars.
+Lab location: PHO 209.
+We are grateful for the funding support from NSF, DARPA, Toyota ITC, Office of Naval Research, Intuit, Boston University, Northwestern, IARPA, SRI.
+{% endcapture %}
+{% capture people %}
+{{ site.data.people.pi.name }} {{ site.data.people.pi.role }} {{ site.data.people.pi.degree }}
+{% for item in site.data.people.pi.affiliations %}{{ item.name }} {% endfor %}
+{{ site.data.people.pi.bio | strip }}
+Email: {{ site.data.people.pi.email }} Phone: {{ site.data.people.pi.phone }} Office: {{ site.data.people.pi.office }} Mailing: {{ site.data.people.pi.mailing }} Erdös number: {{ site.data.people.pi.erdos }}
+{% for person in site.data.people.students %}
+{{ person.name }} {{ person.role }} Research interests: {{ person.interests }} {{ person.email }} 
+{% endfor %}
+{% for person in site.data.people.phd_alumni %}
+{{ person.name }} {{ person.years }} Dissertation: {{ person.dissertation }} {{ person.next }} 
+{% endfor %}
+{{ site.data.people.masters | strip }}
+{{ site.data.people.undergraduates | strip }}
+{% for person in site.data.people.high_school %}
+{{ person.name }} {{ person.detail }} {{ person.next }} 
+{% endfor %}
+{% endcapture %}
+{% capture publications %}
+{% for paper in site.data.highlights %}
+{{ paper.venue }} {{ paper.title }} {{ paper.authors }} {{ paper.summary }} 
+{% endfor %}
+{% for paper in site.data.bibliography.entries %}
+{{ paper.year }} {{ paper.citation }} 
+{% endfor %}
+{% for paper in site.data.bibliography.theses %}
+{{ paper.citation }} 
+{% endfor %}
+{% endcapture %}
+{% capture software %}
+Open-source software: https://github.com/BU-DEPEND-Lab
+{% endcapture %}
+{% capture teaching %}
+{% for course in site.data.teaching %}
+{{ course.code }} {{ course.title }} {{ course.terms }} {{ course.level }} {{ course.summary | strip }} 
+{% endfor %}
+{% endcapture %}
+{% capture pictures %}
+{% for photo in site.data.pictures %}
+{{ photo.title }} {{ photo.caption }} 
+{% endfor %}
+{% endcapture %}
+[
+  {"title": "Home", "url": {{ "/" | relative_url | jsonify }}, "text": {{ home | strip_newlines | jsonify }}},
+  {"title": "People", "url": {{ "/people/" | relative_url | jsonify }}, "text": {{ people | strip_newlines | jsonify }}},
+  {"title": "Publications", "url": {{ "/publications/" | relative_url | jsonify }}, "text": {{ publications | strip_newlines | jsonify }}},
+  {"title": "Software", "url": {{ "/software/" | relative_url | jsonify }}, "text": {{ software | strip_newlines | jsonify }}},
+  {"title": "Teaching", "url": {{ "/teaching/" | relative_url | jsonify }}, "text": {{ teaching | strip_newlines | jsonify }}},
+  {"title": "Pictures", "url": {{ "/pictures/" | relative_url | jsonify }}, "text": {{ pictures | strip_newlines | jsonify }}}
+]

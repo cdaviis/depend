@@ -1,48 +1,53 @@
-- code: ENG EC 545
+- code: ENG EC545
   title: Cyber-Physical Systems
   terms: Fall 2022, Fall 2021, Fall 2019
-  level: Graduate
+  level: Graduate course on embedded and cyber-physical systems.
   summary: >
-    Principles for designing and analyzing cyber-physical systems, with an
-    emphasis on high-assurance systems that have real-time and concurrent
-    behavior. Topics include modeling dynamical behavior, design, and
-    specification and analysis.
+    This course introduces students to the principles underlying the design
+    and analysis of cyber-physical systems (CPSs). A strong emphasis is put
+    on building high-assurance systems with real-time and concurrent behaviors.
+    Topics covered include modeling of dynamical behaviors, design of CPSs,
+    and specification and analysis of CPSs.
   syllabus: /assets/docs/ec545-syllabus.pdf
 
-- code: ENG EC 330
+- code: ENG EC330
   title: Applied Algorithms for Engineers
   terms: Spring 2022, Spring 2021, Spring 2020, Fall 2018
-  level: Undergraduate
+  level: Undergraduate course on algorithms.
   summary: >
-    Efficiency and run-time, graph algorithms, priority queues, and search
-    trees, with approaches to designing algorithms and data structures for
-    numerical and non-numerical problems.
+    Introduction to the general concept of algorithms. Efficiency and run-time
+    of algorithms. Graph algorithms, priority queues, search trees. Various
+    approaches to design of algorithms and data structures, together with their
+    applications to numerical and non-numerical problems.
   syllabus: /assets/docs/ec330-syllabus.pdf
 
-- code: ENG EC 754
+- code: ENG EC754
   title: Computer-Aided Verification and Synthesis
   terms: Fall 2017
-  level: Advanced graduate
+  level: Advanced graduate course on computer-aided verification and synthesis.
   summary: >
-    Formal specifications, modeling formalisms, verification techniques,
-    inductive synthesis, and applications such as autonomous robots and vehicles.
+    The topics covered include formal specifications, modeling formalisms,
+    verification techniques, inductive synthesis, and emerging applications
+    such as autonomous robots and vehicles.
   syllabus: /assets/docs/ec754-syllabus.pdf
 
-- code: ENG EC 535
+- code: ENG EC535
   title: Introduction to Embedded Systems
   terms: Spring 2017
-  level: Graduate
+  level: Graduate course on embedded systems.
   summary: >
-    System specification languages, embedded computer architecture, real-time
-    operating systems, hardware-software co-design, modeling, verification,
-    and embedded applications.
+    The topics covered include system specification languages, embedded
+    computer architecture, real-time operating systems, hardware-software
+    co-design, modeling formalisms, verification techniques, and embedded
+    system applications.
   syllabus: /assets/docs/ec535-syllabus.pdf
 
-- code: ENG EC 551
+- code: ENG EC551
   title: Advanced Digital Design with Verilog and FPGA
   terms: Fall 2016
-  level: Graduate
+  level: Graduate course on digital design and computer-aided design algorithms for FPGAs.
   summary: >
-    Verilog, and the specification, design, simulation, verification, and
-    synthesis of digital designs on FPGAs.
+    The topics covered include hardware description language (Verilog),
+    specification, design, simulation, verification and synthesis of digital
+    designs on FPGAs.
   syllabus: /assets/docs/ec551-syllabus.pdf

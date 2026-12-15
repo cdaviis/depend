@@ -1,0 +1,99 @@
+---
+title: Search
+description: Search the Dependable Computing Laboratory site.
+permalink: /search/
+---
+
+<header class="page-header">
+  <h1>Search</h1>
+  <p id="search-status">Type a word or phrase to search the site.</p>
+</header>
+
+<div class="section">
+  <ul id="search-results" class="search-results"></ul>
+</div>
+
+<script>
+(function () {
+  var status = document.getElementById("search-status");
+  var list = document.getElementById("search-results");
+  var params = new URLSearchParams(window.location.search);
+  var query = (params.get("q") || "").trim();
+  var input = document.getElementById("site-search");
+  if (input) input.value = query;
+
+  if (!query) return;
+
+  var words = query.toLowerCase().split(/\s+/).filter(function (word) {
+    return word.length > 0;
+  });
+
+  fetch("{{ '/search.json' | relative_url }}")
+    .then(function (response) { return response.json(); })
+    .then(function (pages) {
+      var hits = pages.filter(function (page) {
+        var haystack = (page.title + " " + page.text).toLowerCase();
+        return words.every(function (word) { return haystack.indexOf(word) !== -1; });
+      });
+
+      status.textContent = hits.length === 1
+        ? "1 result for “" + query + "”"
+        : hits.length + " results for “" + query + "”";
+
+      if (!hits.length) return;
+
+      hits.forEach(function (page) {
+        var item = document.createElement("li");
+        var link = document.createElement("a");
+        link.className = "search-hit";
+        link.href = page.url;
+        var heading = document.createElement("h2");
+        heading.textContent = page.title;
+        var excerpt = document.createElement("p");
+        excerpt.innerHTML = highlight(snippet(page.text, words), words);
+        link.appendChild(heading);
+        link.appendChild(excerpt);
+        item.appendChild(link);
+        list.appendChild(item);
+      });
+    })
+    .catch(function () {
+      status.textContent = "Search is unavailable right now.";
+    });
+
+  function snippet(text, terms) {
+    var flat = text.replace(/\s+/g, " ").trim();
+    var lower = flat.toLowerCase();
+    var index = -1;
+    terms.forEach(function (term) {
+      var found = lower.indexOf(term);
+      if (found !== -1 && (index === -1 || found < index)) index = found;
+    });
+    if (index < 0) return flat.slice(0, 220);
+    var start = Math.max(0, index - 70);
+    var end = Math.min(flat.length, index + 150);
+    if (start > 0) start = flat.indexOf(" ", start) + 1 || start;
+    if (end < flat.length) {
+      var boundary = flat.lastIndexOf(" ", end);
+      if (boundary > index) end = boundary;
+    }
+    var slice = flat.slice(start, end).trim();
+    if (start > 0) slice = "…" + slice;
+    if (end < flat.length) slice = slice + "…";
+    return slice;
+  }
+
+  function highlight(text, terms) {
+    var html = text
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+    terms.slice().sort(function (a, b) { return b.length - a.length; }).forEach(function (term) {
+      if (term.length < 2) return;
+      var pattern = new RegExp("\\b" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "gi");
+      html = html.replace(pattern, function (match) { return "<mark>" + match + "</mark>"; });
+    });
+    return html;
+  }
+})();
+</script>

@@ -1,0 +1,18 @@
+- name: NSF
+  image: /assets/images/funders/nsf.jpeg
+- name: DARPA
+  image: /assets/images/funders/darpa.jpeg
+- name: Toyota InfoTechnology Center
+  image: /assets/images/funders/toyota-itc.png
+- name: Office of Naval Research
+  image: /assets/images/funders/onr.png
+- name: Intuit
+  image: /assets/images/funders/intuit.png
+- name: Boston University
+  image: /assets/images/funders/bu.png
+- name: Northwestern University
+  image: /assets/images/funders/northwestern.png
+- name: IARPA
+  image: /assets/images/funders/iarpa.png
+- name: SRI International
+  image: /assets/images/funders/sri.png
