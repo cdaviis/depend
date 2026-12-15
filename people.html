@@ -1,0 +1,82 @@
+---
+title: People
+description: Faculty, students, and alumni of the Dependable Computing Laboratory at Boston University.
+---
+
+<header class="page-header">
+  <h1>People</h1>
+  <p>The lab is led by Dr. Wenchao Li in Electrical &amp; Computer Engineering at Boston University.</p>
+</header>
+
+<div class="section">
+  <div class="pi-card">
+    <img class="pi-portrait" src="{{ site.data.people.pi.image | relative_url }}" alt="Portrait of Wenchao Li">
+    <div class="pi-info">
+      <h2>{{ site.data.people.pi.name }}</h2>
+      <div class="title">{{ site.data.people.pi.title }} · {{ site.data.people.pi.role }}</div>
+      <p class="bio">{{ site.data.people.pi.bio }}</p>
+      <p class="pi-meta">Office {{ site.data.people.pi.office }} · {{ site.data.people.pi.phone }} · {{ site.data.people.pi.mailing }}</p>
+      <div class="pi-links">
+        <a href="mailto:{{ site.data.people.pi.email }}">{{ site.data.people.pi.email }}</a>
+        <a href="{{ site.data.people.pi.cv }}">Curriculum vitae</a>
+        <a href="{{ site.data.people.pi.scholar }}">Google Scholar</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label">Current Ph.D. students</div>
+  <div class="student-grid">
+    {% for person in site.data.people.students %}
+    <article class="student-card">
+      <img class="student-portrait" src="{{ person.image | relative_url }}" alt="Portrait of {{ person.name }}">
+      <h3>{{ person.name }}</h3>
+      <div class="role">{{ person.role }}</div>
+      <p class="interests">{{ person.interests }}</p>
+      <p class="since">{{ person.since }}{% if person.advisor_name %} · Co-advised with <a href="{{ person.advisor_url }}">{{ person.advisor_name }}</a>{% endif %}</p>
+      <div class="student-links">
+        <a href="{{ person.site }}">Website</a>
+        <a href="mailto:{{ person.email }}">Email</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label">Ph.D. alumni</div>
+  <ul class="alumni-list">
+    {% for person in site.data.people.phd_alumni %}
+    <li>
+      <a href="{{ person.site }}">{{ person.name }}</a>
+      <span class="alumni-years">{{ person.years }}</span>
+      <span class="alumni-detail">Dissertation: <a href="{{ person.dissertation_url }}">{{ person.dissertation }}</a></span>
+      <span class="alumni-detail">{{ person.next }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="section prose">
+  <div class="section-label">Master’s alumni</div>
+  <p>{{ site.data.people.masters }}</p>
+</div>
+
+<div class="section prose">
+  <div class="section-label">Undergraduate alumni</div>
+  <p>{{ site.data.people.undergraduates }}</p>
+</div>
+
+<div class="section">
+  <div class="section-label">High school students</div>
+  <p class="prose-note">Through the <a href="https://www.bu.edu/summer/high-school-programs/research/">BU RISE program</a>.</p>
+  <ul class="alumni-list alumni-list--compact">
+    {% for person in site.data.people.high_school %}
+    <li>
+      <strong>{{ person.name }}</strong>
+      <span class="alumni-detail">{{ person.detail }}{% if person.next %} · {{ person.next }}{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

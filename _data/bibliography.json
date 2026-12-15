@@ -1,0 +1,554 @@
+{
+  "entries": [
+    {
+      "year": "2026",
+      "citation": "Zijian Guo, İlker Işık, H. M. Sabbir Ahmad, and Wenchao Li. SpecRLBench: A Benchmark for Generalization in Specification-Guided Reinforcement Learning CoRL Workshop on Compositional Generalization for Real-World Robot Learning, 2026.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/SpecRLBench"
+        }
+      ]
+    },
+    {
+      "year": "2026",
+      "citation": "Multi-Robot Multi-Queue Control via Exhaustive Assignment Actor-Critic Learning Mohammad Merati, H M Sabbir Ahmad, Wenchao Li, and David Castanon. The Sixty-Fifth IEEE Conference on Decision and Control (CDC), 2026."
+    },
+    {
+      "year": "2026",
+      "citation": "Names Don’t Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning İlker Işık and Wenchao Li. The Forty-Third International Conference on Machine Learning (ICML), 2026.",
+      "links": [
+        {
+          "label": "Project page",
+          "url": "https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "citation": "One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning Zijian Guo, İlker Işık, H. M. Sabbir Ahmad, and Wenchao Li. The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS), 2025.",
+      "links": [
+        {
+          "label": "Project page",
+          "url": "https://bu-depend-lab.github.io/GenZ-LTL/"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "citation": "Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems H. M. Sabbir Ahmad, Ehsan Sabouni, Alexander Wasilkoff, Param Budhraja, Zijian Guo, Songyuan Zhang, Chuchu Fan, Christos G. Cassandras, and Wenchao Li. The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS), 2025.",
+      "links": [
+        {
+          "label": "Project page",
+          "url": "https://bu-depend-lab.github.io/HMARL-CBF/"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "citation": "Safe and Secure Control of Connected and Automated Vehicles: An Event-Triggered Control Approach using Trust-Aware Robust Control Barrier Functions H. M. Sabbir Ahmad, Ehsan Sabouni, Wei Xiao, Christos G. Cassandras, and Wenchao Li. ACM Transactions on Cyber-Physical Systems (TCPS), 2025."
+    },
+    {
+      "year": "2025",
+      "citation": "Safety Guaranteed Robust Multi-Agent Reinforcement Learning with Hierarchical Control for Connected and Automated Vehicles Zhili Zhang*, H M Sabbir Ahmad*, Ehsan Sabouni*, Yanchao Sun, Furong Huang, Wenchao Li, and Fei Miao. (* indicates equal contributions) International Conference on Robotics and Automation (ICRA), 2025."
+    },
+    {
+      "year": "2025",
+      "citation": "Constraint-Conditioned Actor-Critic for Offline Safe Reinforcement Learning Zijian Guo, Weichao Zhou, Shengao Wang, and Wenchao Li. The Thirteenth International Conference on Learning Representations (ICLR), 2025.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/CCAC"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "citation": "Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation Chenyu Wang, Weichao Zhou, Shantanu Ghosh, Kayhan Batmanghelich, and Wenchao Li. Annual Conference of the Nations of the Americas Chapter of the ACL (NAACL), 2025."
+    },
+    {
+      "year": "2024",
+      "citation": "Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment Weichao Zhou and Wenchao Li. The 38th Annual Conference on Neural Information Processing Systems (NeurIPS), 2024."
+    },
+    {
+      "year": "2024",
+      "citation": "HyQE: Ranking Contexts with Hypothetical Query Embeddings Weichao Zhou, Jiaxin Zhang, Hilaf Hasson, Anu Singh, and Wenchao Li. The 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024."
+    },
+    {
+      "year": "2024",
+      "citation": "Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems Ehsan Sabouni, H M Sabbir Ahmad, Vittorio Giammarino, Christos G. Cassandras, Ioannis Ch. Paschalidis, and Wenchao Li. The 63rd IEEE Conference on Decision and Control (CDC), 2024."
+    },
+    {
+      "year": "2024",
+      "citation": "Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning Zijian Guo, Weichao Zhou and Wenchao Li. International Conference on Machine Learning (ICML), 2024.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/SDT"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "citation": "Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions H M Sabbir Ahmad, Ehsan Sabouni, Akua Dickson, Wei Xiao, Christos Cassandras and Wenchao Li. ISOC Symposium on Vehicle Security and Privacy (VehicleSec), 2024."
+    },
+    {
+      "year": "2024",
+      "citation": "DeLF: Designing Learning Environments with Foundation Models Aida Afshar and Wenchao Li. The 38th Annual AAAI Conference on Artificial Intelligence (AAAI), Workshop on Synergy of Reinforcement Learning and Large Language Models, 2024."
+    },
+    {
+      "year": "2024",
+      "citation": "REGLO: Provable Neural Network Repair for Global Robustness Properties Feisi Fu, Zhilu Wang, Weichao Zhou, Yixuan Wang, Jiameng Fan, Chao Huang, Zhu Qi, Xin Chen and Wenchao Li. The 38th Annual AAAI Conference on Artificial Intelligence (AAAI), 2024."
+    },
+    {
+      "year": "2023",
+      "citation": "Universal Trojan Signatures in Reinforcement Learning Manoj Acharya, Weichao Zhou, Anirban Roy, Xiao Lin, Wenchao Li and Susmit Jha. Annual Conference on Neural Information Processing Systems (NeurIPS), Workshop on Backdoors in Deep Learning (BUGS), 2023."
+    },
+    {
+      "year": "2023",
+      "citation": "POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems Yixuan Wang*, Weichao Zhou*, Jiameng Fan, Zhilu Wang, Jiajun Li, Xin Chen, Chao Huang, Wenchao Li and Qi Zhu. (* indicates equal contributions) IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2023.",
+      "links": [
+        {
+          "label": "Tool",
+          "url": "https://github.com/ChaoHuang2018/POLAR_Tool"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "citation": "Verification and Design of Robust and Safe Neural Network-enabled Autonomous Systems Qi Zhu, Wenchao Li, Chao Huang, Xin Chen, Weichao Zhou, Yixuan Wang, Jiajun Li and Feisi Fu. The 59th Annual Allerton Conference on Communication, Control, and Computing (Allerton), 2023 (Invited)."
+    },
+    {
+      "year": "2023",
+      "citation": "Dormant Neural Trojans Feisi Fu, Panagiota Kiourti and Wenchao Li. The 22nd IEEE International Conference on Machine Learning and Applications (ICMLA), 2023."
+    },
+    {
+      "year": "2023",
+      "citation": "Merging Control in Mixed Traffic with Safety Guarantees: A Safe Sequencing Policy with Optimal Motion Control Ehsan Sabouni, H M Sabbir Ahmad, Wei Xiao, Christos G. Cassandras and Wenchao Li. The 26th IEEE International Conference on Intelligent Transportation Systems (ITSC), 2023."
+    },
+    {
+      "year": "2023",
+      "citation": "Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles H M Sabbir Ahmad, Ehsan Sabouni, Wei Xiao, Christos G. Cassandras and Wenchao Li. The 26th IEEE International Conference on Intelligent Transportation Systems (ITSC), 2023."
+    },
+    {
+      "year": "2023",
+      "citation": "Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging Ehsan Sabouni*, H M Sabbir Ahmad*, Wei Xiao, Christos G. Cassandras and Wenchao Li. (* indicates joint first-authors) The 7th IEEE Conference on Control Technology and Applications (CCTA), 2023 (Outstanding Student Paper Award)."
+    },
+    {
+      "year": "2023",
+      "citation": "Evaluations of Cyber Attacks on Cooperative Control of Connected and Autonomous Vehicles at Bottleneck Points H M Sabbir Ahmad, Ehsan Sabouni, Wei Xiao, Christos G. Cassandras and Wenchao Li. ISOC Symposium on Vehicle Security and Privacy (VehicleSec), 2023."
+    },
+    {
+      "year": "2023",
+      "citation": "Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations Kacper Wardega, Max von Hippel, Roberto Tron, Cristina Nita-Rotaru and Wenchao Li. The 22nd International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2023.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/DBP"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "citation": "HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements Kacper Wardega, Max von Hippel, Roberto Tron, Cristina Nita-Rotaru and Wenchao Li. The 22nd International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2023."
+    },
+    {
+      "year": "2022",
+      "citation": "REGLO: Provable Neural Network Repair for Global Robustness Properties Feisi Fu, Zhilu Wang, Jiameng Fan, Yixuan Wang, Chao Huang, Qi Zhu, Xin Chen and Wenchao Li. NeurIPS Workshop on Trustworthy and Socially Responsible Machine Learning (TSRML), 2022."
+    },
+    {
+      "year": "2022",
+      "citation": "POLAR: A Polynomial Arithmetic Framework for Verifying Neural-Network Controlled Systems Chao Huang, Jiameng Fan, Xin Chen, Wenchao Li and Qi Zhu. The 20th International Symposium on Automated Technology for Verification and Analysis (ATVA), 2022.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2106.13867"
+        },
+        {
+          "label": "Tool",
+          "url": "https://github.com/ChaoHuang2018/POLAR_Tool"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "citation": "DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck Jiameng Fan and Wenchao Li. The 39th International Conference on Machine Learning (ICML), 2022.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2102.13268"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "citation": "A Hierarchical Bayesian Approach to Inverse Reinforcement Learning with Symbolic Reward Machines Weichao Zhou and Wenchao Li. The 39th International Conference on Machine Learning (ICML), 2022.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2204.09772"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "citation": "Sound and Complete Neural Network Repair with Minimality and Locality Guarantees Feisi Fu and Wenchao Li. The 10th International Conference on Learning Representations (ICLR), 2022.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2110.07682"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "citation": "Programmatic Reward Design by Example Weichao Zhou and Wenchao Li. The 36th AAAI Conference on Artificial Intelligence (AAAI), 2022.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2112.08438"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "citation": "Opportunistic Communication with Latency Guarantees for Intermittently-Powered Devices Kacper Wardega, Wenchao Li, Hyoseung Kim, Yawen Wu, Zhenge Jia and Jingtong Hu. Design, Automation and Test in Europe Conference (DATE), 2022."
+    },
+    {
+      "year": "2021",
+      "citation": "MISA: Online Defense of Trojaned Models using Misattributions Panagiota Kiourti, Wenchao Li, Anirban Roy, Karan Sikka and Susmit Jha. Annual Computer Security Applications Conference (ACSAC), 2021.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2103.15918"
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "citation": "Cross-Layer Adaptation with Safety-Assured Proactive Task Job Skipping Zhilu Wang, Chao Huang, Hyoseung Kim, Wenchao Li and Qi Zhu. ACM Transactions on Embedded Computing Systems (TECS), 2021."
+    },
+    {
+      "year": "2021",
+      "citation": "Adversarial Training and Provable Robustness: A Tale of Two Objectives Jiameng Fan and Wenchao Li. The 35th AAAI Conference on Artificial Intelligence (AAAI), February 2021.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2008.06081"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/AdvIBP"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "citation": "Know the Unknowns: Addressing Disturbances and Uncertainties in Autonomous Systems Qi Zhu, Wenchao Li, Hyoseung Kim, Yecheng Xiang, Kacper Wardega, Zhilu Wang, Yixuan Wang, Hengyi Liang, Chao Huang, Jiameng Fan and Hyunjong Choi. International Conference on Computer Aided Design (ICCAD), November 2020."
+    },
+    {
+      "year": "2020",
+      "citation": "Runtime-Safety-Guided Policy Repair Weichao Zhou, Ruihan Gao, BaekGyu Kim, Eunsuk Kang and Wenchao Li. The 20th International Conference on Runtime Verification (RV), October 2020."
+    },
+    {
+      "year": "2020",
+      "citation": "Divide and Slide: Layer-Wise Refinement for Output Range Analysis of Deep Neural Networks Chao Huang, Jiameng Fan, Xin Chen, Wenchao Li and Qi Zhu. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), Volume: 39, Issue: 11, PP. 3323 – 3335, November 2020.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://ieeexplore.ieee.org/document/9211410"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "citation": "ReachNN*: A Tool for Reachability Analysis of Neural-Network Controlled Systems Jiameng Fan, Chao Huang, Xin Chen, Wenchao Li and Qi Zhu. The 18th International Symposium on Automated Technology for Verification and Analysis (ATVA), October 2020."
+    },
+    {
+      "year": "2020",
+      "citation": "TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning Panagiota Kiourti, Kacper Wardega, Susmit Jha and Wenchao Li. ACM/EDAC/IEEE Design Automation Conference (DAC), July 2020. Coverage by the WIRED magazine: “Tainted Data Can Teach Algorithms the Wrong Lessons”",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/1903.06638"
+        },
+        {
+          "label": "WIRED",
+          "url": "https://www.wired.com/story/tainted-data-teach-algorithms-wrong-lessons/"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "citation": "Opportunistic Intermittent Control with Safety Guarantees for Autonomous Systems Chao Huang, Shichao Xu, Zhilu Wang, Shuyue Lan, Wenchao Li and Qi Zhu. ACM/IEEE Design Automation Conference (DAC), July 2020."
+    },
+    {
+      "year": "2020",
+      "citation": "Application-Aware Scheduling of Networked Applications over the Low-Power Wireless Bus Kacper Wardega and Wenchao Li. Design, Automation and Test in Europe Conference (DATE), March 2020."
+    },
+    {
+      "year": "2019",
+      "citation": "Towards Verification-Aware Knowledge Distillation for Neural-Network Controlled Systems Jiameng Fan, Chao Huang, Wenchao Li, Xin Chen and Qi Zhu. International Conference on Computer Aided Design (ICCAD), November 2019.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://ieeexplore.ieee.org/document/8942059"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/ReachNNStar"
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "citation": "ReachNN: Reachability Analysis of Neural-Network Controlled Systems Chao Huang, Jiameng Fan, Wenchao Li, Xin Chen and Qi Zhu. ACM Transactions on Embedded Computing Systems (TECS), Volume 18, Issue 5s, Article 106, October 2019.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3358228"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/pdf/1906.10654.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/BU-DEPEND-Lab/ReachNNStar"
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "citation": "Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation Jiameng Fan and Wenchao Li. International Conference on Learning Representation (ICLR), Workshop on Safe Machine Learning: Specification, Robustness, and Assurance, May 2019.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2019/04/GP-DDPG.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "citation": "Resilience of Multi-Robot Systems to Physical Masquerade Attacks Kacper Wardega, Roberto Tron and Wenchao Li. IEEE Workshop on the Internet of Safe Things (SafeThings), May 2019."
+    },
+    {
+      "year": "2019",
+      "citation": "Masquerade Attack Detection Through Observation Planning for Multi-Robot Systems Kacper Wardega, Roberto Tron and Wenchao Li. International Conference on Autonomous Agents and Multiagent Systems (AAMAS), May 2019."
+    },
+    {
+      "year": "2019",
+      "citation": "Exploring Weakly-hard Paradigm for Networked Systems Chao Huang, Kacper Wardega, Wenchao Li and Qi Zhu. International Workshop on Design Automation for CPS and IoT (DESTION), April 2019."
+    },
+    {
+      "year": "2019",
+      "citation": "Formal Verification of Weakly-Hard Systems Chao Huang, Wenchao Li and Qi Zhu. International Conference on Hybrid Systems: Computation and Control (HSCC), April 2019.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://dl.acm.org/citation.cfm?id=3311811"
+        }
+      ]
+    },
+    {
+      "year": "2018",
+      "citation": "Safety-Aware Apprenticeship Learning. Weichao Zhou and Wenchao Li. International Conference on Computer Aided Verification (CAV), July 2018.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2018/06/SafeAL.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "citation": "Design Automation of Cyber-Physical Systems: Challenges, Advances, and Opportunities. Sanjit A. Seshia, Shiyan Hu, Wenchao Li and Qi Zhu. IEEE Transactions on Computer-Aided Design of Circuits and Systems (TCAD), September 2017.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/tcad-cps17.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "citation": "Extensibility-Driven Automotive In-Vehicle Architecture Design. Qi Zhu, Hengyi Liang, Licong Zhang, Debayan Roy, Wenchao Li and Samarjit Chakraborty. ACM/IEEE Design Automation Conference (DAC), June 2017."
+    },
+    {
+      "year": "2017",
+      "citation": "Delay-Aware Design, Analysis and Verification of Intelligent Intersection Management. Bowen Zheng, Chung-Wei Lin, Hengyi Liang, Shinichi Shiraishi, Wenchao Li and Qi Zhu. IEEE International Conference on Smart Computing (SMARTCOMP), May 2017."
+    },
+    {
+      "year": "2016",
+      "citation": "Analysis of Production Data Manipulation Attacks in Petroleum Cyber-Physical Systems. Xiaodao Chen, Yuchen Zhou, Hong Zhou, Chaowei Wan, Qi Zhu, Wenchao Li and Shiyan Hu. IEEE/ACM International Conference on Computer-Aided Design (ICCAD), November 2016."
+    },
+    {
+      "year": "2016",
+      "citation": "Contract-Based Verification of Complex Time-Dependent Behaviors in Avionic Systems. Devesh Bhatt, Arunabh Chattopadhyay, Wenchao Li, David Oglesby, Sam Owre and Natarajan Shankar. NASA Formal Methods Symposium (NFM), June 2016."
+    },
+    {
+      "year": "2016",
+      "citation": "ARSENAL: Automatic Requirements Specification Extraction from Natural Language. Shalini Ghosh, Daniel Elenius, Wenchao Li, Patrick Lincoln, Natarajan Shankar and Wilfried Steiner. NASA Formal Methods Symposium (NFM), June 2016."
+    },
+    {
+      "year": "2016",
+      "citation": "Detecting Similar Programs via the Weisfeiler-Leman Graph Kernel. Wenchao Li, Hassen Saidi, Huascar Sanchez, Martin Schaf, and Pascal Schweitzer. International Conference on Software Reuse (ICSR), June 2016."
+    },
+    {
+      "year": "2015",
+      "citation": "Design and Verification for Multi-Rate Distributed Systems. Wenchao Li, Leonard Gerard and Natarajan Shankar. ACM/IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE), September 2015.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/radl-memocode15.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2015",
+      "citation": "Design and Verification for Transportation System Security. Bowen Zheng, Wenchao Li, Peng Deng, Leonard Gerard, Qi Zhu and Natarajan Shankar. ACM/IEEE Design Automation Conference (DAC), June 2015."
+    },
+    {
+      "year": "2014",
+      "citation": "Synthesis for Human-in-the-Loop Control Systems. Wenchao Li, Dorsa Sadigh, S. Shankar Sastry and Sanjit A. Seshia. International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS), April 2014.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/hilp-tacas14.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2014",
+      "citation": "Data-Driven Probabilistic Modeling and Verification of Human Driver Behavior. Dorsa Sadigh, Katherine Driggs-Campbell, Alberto Puggelli, Wenchao Li, Victor Shia, Ruzena Bajcsy, Alberto Sangiovanni-Vincentelli, S. Shankar Sastry and Sanjit A. Seshia. AAAI Symposium on Modeling in Human Machine Systems: Challenges for Formal Verification, March 2014."
+    },
+    {
+      "year": "2013",
+      "citation": "Reverse Engineering Digital Circuits Using Structural and Functional Analyses. Pramod Subramanyan, Nestan Tsiskaridze, Wenchao Li, Adria Gascon, Wei Yang Tan, Ashish Tiwari, Natarajan Shankar, Sanjit A. Seshia and Sharad Malik. IEEE Transactions on Emerging Topics in Computing: Special Issue on Nanoscale Architectures for Hardware Security, Trust and Reliability (TETC), December 2013."
+    },
+    {
+      "year": "2013",
+      "citation": "Polynomial-Time Verification of PCTL Properties of MDPs with Convex Uncertainties. Alberto Puggelli, Wenchao Li, Alberto L. Sangiovanni-Vincentelli and Sanjit A. Seshia. International Conference on Computer Aided Verification (CAV), July 2013.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/cmdp-cav13.pdf"
+        },
+        {
+          "label": "Tech report",
+          "url": "http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-24.html"
+        }
+      ]
+    },
+    {
+      "year": "2013",
+      "citation": "WordRev: Finding Word-Level Structures in a Sea of Bit-Level Gates. Wenchao Li, Adria Gascon, Pramod Subramanyan, Wei Yang Tan, Ashish Tiwari, Sharad Malik, Natarajan Shankar, Sanjit A. Seshia. IEEE International Symposium on Hardware-Oriented Security and Trust (HOST), June 2013."
+    },
+    {
+      "year": "2013",
+      "citation": "Power-Aware Dynamic Control of Error-Resilience Mechanisms. Wenchao Li, Susmit Jha and Sanjit A. Seshia. Workshop on Silicon Errors in Logic – System Effects (SELSE), March 2013."
+    },
+    {
+      "year": "2012",
+      "citation": "Sparse Coding for Specification Mining and Error Localization. Wenchao Li and Sanjit A. Seshia. International Conference on Runtime Verification (RV), September 2012."
+    },
+    {
+      "year": "2012",
+      "citation": "Reverse Engineering Circuits Using Behavioral Pattern Mining. Wenchao Li, Zach Wasson and Sanjit A. Seshia. IEEE International Symposium on Hardware-Oriented Security and Trust (HOST), June 2012.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/revengine-host12.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2012",
+      "citation": "CrowdMine: Towards Crowdsourced Human-Assisted Verification. Wenchao Li, Sanjit A. Seshia and Somesh Jha. ACM/IEEE Design Automation Conference (DAC), June 2012."
+    },
+    {
+      "year": "2011",
+      "citation": "Mining Assumptions for Synthesis. Wenchao Li, Lili Dworkin and Sanjit A. Seshia. ACM/IEEE International Conference on Formal Methods and Models for Codesign (MEMOCODE), July 2011.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/assumemine-memocode11.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2010",
+      "citation": "Scalable Specification Mining for Verification and Diagnosis. Wenchao Li, Alessandro Forin and Sanjit A. Seshia. ACM/IEEE Design Automation Conference (DAC), June 2010.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/specmine-dac10.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2009",
+      "citation": "Localizing Transient Faults Using Dynamic Bayesian Networks. Susmit Jha, Wenchao Li and Sanjit A. Seshia. IEEE International High Level Design Validation and Test Workshop (HLDVT), November 2009."
+    },
+    {
+      "year": "2009",
+      "citation": "Algorithms for Green Buildings: Learning-Based Techniques for Energy Prediction and Fault Diagnosis. Daniel Holcomb, Wenchao Li and Sanjit A. Seshia. Technical Report, University of California, Berkeley, UCB/EECS-2009-138, October 2009."
+    },
+    {
+      "year": "2009",
+      "citation": "Optimizations of an Application-Level Protocol for Enhanced Dependability in FlexRay. Wenchao Li, Marco D. Natale, Wei Zheng, Paolo Giusto, Alberto Sangiovanni-Vincentelli and Sanjit A. Seshia. IEEE/ACM Design, Automation and Test in Europe (DATE), April 2009."
+    },
+    {
+      "year": "2009",
+      "citation": "Design as You See FIT: System-Level Soft Error Analysis of Sequential Circuits. Daniel Holcomb, Wenchao Li and Sanjit A. Seshia. IEEE/ACM Design, Automation and Test in Europe (DATE), April 2009."
+    },
+    {
+      "year": "2008",
+      "citation": "A Theory of Mutations with Applications to Vacuity, Coverage, and Fault Tolerance. Orna Kupferman, Wenchao Li and Sanjit A. Seshia. IEEE International Conference on Formal Methods in Computer-Aided Design (FMCAD), November 2008.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/mutations-fmcad08.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2008",
+      "citation": "On the Duality between Vacuity and Coverage. Orna Kupferman, Wenchao Li and Sanjit A. Seshia. Technical Report, University of California, Berkeley, UCB/EECS-2008-26, March 2008."
+    },
+    {
+      "year": "2007",
+      "citation": "Verification-guided soft error resilience. Sanjit A. Seshia, Wenchao Li and Subhasish Mitra. IEEE/ACM Conference on Design, Automation and Test in Europe (DATE), April 2007.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sites.bu.edu/depend/files/2017/02/vgser-date07.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2007",
+      "citation": "Physical Activity Monitoring for Assisted Living at Home. Roozbeh Jafari, Wenchao Li, Ruzena Bajcsy, Steven Glaser and Shankar Sastry. International Conference on Body Sensor Networks (BSN), March 2007."
+    }
+  ],
+  "theses": [
+    {
+      "citation": "Specification Mining: New Formalisms, Algorithms and Applications. Wenchao Li. Ph.D. Thesis, University of California, Berkeley.",
+      "links": [
+        {
+          "label": "Tech report",
+          "url": "http://www.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-20.html"
+        }
+      ]
+    },
+    {
+      "citation": "Formal Methods for Reverse Engineering Gate-Level Netlists. Wenchao Li. Master Report, University of California, Berkeley.",
+      "links": [
+        {
+          "label": "Tech report",
+          "url": "http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-222.html"
+        }
+      ]
+    }
+  ]
+}

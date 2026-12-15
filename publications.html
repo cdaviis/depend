@@ -1,0 +1,95 @@
+---
+title: Publications
+description: Selected and complete publications from the Dependable Computing Laboratory.
+---
+
+<header class="page-header">
+  <h1>Publications</h1>
+  <p>Selected recent papers, then the full list. A complete record is also on <a href="https://scholar.google.com/citations?user=zwA5eokAAAAJ&hl=en">Google Scholar</a>.</p>
+</header>
+
+<div class="section">
+  <div class="section-label section-label--no-border">Selected</div>
+  <div class="featured-pubs">
+    {% for paper in site.data.highlights %}
+    <article class="pub-item">
+      <div class="pub-venue">{{ paper.venue }}</div>
+      <div class="pub-info">
+        <h4>{{ paper.title }}</h4>
+        <div class="authors">{{ paper.authors }}</div>
+        {% if paper.summary %}<p class="pub-summary">{{ paper.summary }}</p>{% endif %}
+        {% if paper.links %}
+        <div class="pub-links">
+          {% for link in paper.links %}
+          <a href="{{ link.url }}">{{ link.label }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label">All publications</div>
+  <div class="pub-search-wrapper">
+    <label class="visually-hidden" for="pub-search">Search publications</label>
+    <input id="pub-search" class="pub-search" type="search" placeholder="Search by title, author, or venue" autocomplete="off">
+  </div>
+  <p id="pub-no-results" class="pub-no-results" hidden>No publications match that search.</p>
+  <ul class="pub-list" id="pub-list">
+    {% for paper in site.data.bibliography.entries %}
+    <li class="pub-entry">
+      <div class="pub-venue">{{ paper.year }}</div>
+      <div class="pub-body">
+        <h3>{{ paper.citation }}</h3>
+        {% if paper.links %}
+        <div class="pub-links">
+          {% for link in paper.links %}
+          <a href="{{ link.url }}">{{ link.label }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="section">
+  <div class="section-label">Theses</div>
+  <ul class="pub-list">
+    {% for paper in site.data.bibliography.theses %}
+    <li class="pub-entry">
+      <div class="pub-venue">Thesis</div>
+      <div class="pub-body">
+        <h3>{{ paper.citation }}</h3>
+        {% if paper.links %}
+        <div class="pub-links">
+          {% for link in paper.links %}
+          <a href="{{ link.url }}">{{ link.label }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<script>
+  const input = document.getElementById("pub-search");
+  const items = [...document.querySelectorAll("#pub-list .pub-entry")];
+  const empty = document.getElementById("pub-no-results");
+  input.addEventListener("input", () => {
+    const query = input.value.trim().toLowerCase();
+    let shown = 0;
+    for (const item of items) {
+      const match = !query || item.textContent.toLowerCase().includes(query);
+      item.hidden = !match;
+      if (match) shown += 1;
+    }
+    empty.hidden = shown !== 0;
+  });
+</script>

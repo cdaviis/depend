@@ -1,0 +1,23 @@
+---
+title: Teaching
+description: Courses taught by Wenchao Li at Boston University.
+---
+
+<header class="page-header">
+  <h1>Teaching</h1>
+  <p>Courses in cyber-physical systems, algorithms, verification, embedded systems, and digital design.</p>
+</header>
+
+<div class="section">
+  <div class="course-list">
+    {% for course in site.data.teaching %}
+    <article class="course-card">
+      <div class="course-code">{{ course.code }} · {{ course.level }}</div>
+      <h2>{{ course.title }}</h2>
+      <p class="course-terms">{{ course.terms }}</p>
+      <p>{{ course.summary }}</p>
+      <a href="{{ course.syllabus | relative_url }}">Syllabus</a>
+    </article>
+    {% endfor %}
+  </div>
+</div>

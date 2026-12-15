@@ -1,0 +1,48 @@
+- code: ENG EC 545
+  title: Cyber-Physical Systems
+  terms: Fall 2022, Fall 2021, Fall 2019
+  level: Graduate
+  summary: >
+    Principles for designing and analyzing cyber-physical systems, with an
+    emphasis on high-assurance systems that have real-time and concurrent
+    behavior. Topics include modeling dynamical behavior, design, and
+    specification and analysis.
+  syllabus: /assets/docs/ec545-syllabus.pdf
+
+- code: ENG EC 330
+  title: Applied Algorithms for Engineers
+  terms: Spring 2022, Spring 2021, Spring 2020, Fall 2018
+  level: Undergraduate
+  summary: >
+    Efficiency and run-time, graph algorithms, priority queues, and search
+    trees, with approaches to designing algorithms and data structures for
+    numerical and non-numerical problems.
+  syllabus: /assets/docs/ec330-syllabus.pdf
+
+- code: ENG EC 754
+  title: Computer-Aided Verification and Synthesis
+  terms: Fall 2017
+  level: Advanced graduate
+  summary: >
+    Formal specifications, modeling formalisms, verification techniques,
+    inductive synthesis, and applications such as autonomous robots and vehicles.
+  syllabus: /assets/docs/ec754-syllabus.pdf
+
+- code: ENG EC 535
+  title: Introduction to Embedded Systems
+  terms: Spring 2017
+  level: Graduate
+  summary: >
+    System specification languages, embedded computer architecture, real-time
+    operating systems, hardware-software co-design, modeling, verification,
+    and embedded applications.
+  syllabus: /assets/docs/ec535-syllabus.pdf
+
+- code: ENG EC 551
+  title: Advanced Digital Design with Verilog and FPGA
+  terms: Fall 2016
+  level: Graduate
+  summary: >
+    Verilog, and the specification, design, simulation, verification, and
+    synthesis of digital designs on FPGAs.
+  syllabus: /assets/docs/ec551-syllabus.pdf

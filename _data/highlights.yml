@@ -1,0 +1,60 @@
+- venue: ICML 2026
+  title: "Names Don’t Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning"
+  authors: İlker Işık and Wenchao Li
+  summary: A Transformer mechanism that is provably invariant to the renaming of interchangeable tokens.
+  links:
+    - label: Project page
+      url: https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/
+
+- venue: NeurIPS 2025
+  title: "One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning"
+  authors: Zijian Guo, İlker Işık, H. M. Sabbir Ahmad, and Wenchao Li
+  summary: A method that lets reinforcement learning agents zero-shot generalize to arbitrary linear temporal logic task specifications.
+  links:
+    - label: Project page
+      url: https://bu-depend-lab.github.io/GenZ-LTL/
+
+- venue: NeurIPS 2025
+  title: Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems
+  authors: H. M. Sabbir Ahmad, Ehsan Sabouni, Alexander Wasilkoff, Param Budhraja, Zijian Guo, Songyuan Zhang, Chuchu Fan, Christos Cassandras, and Wenchao Li
+  summary: A hierarchical multi-agent reinforcement learning algorithm that learns high-level coordination and safe low-level policies together.
+  links:
+    - label: Project page
+      url: https://bu-depend-lab.github.io/HMARL-CBF/
+
+- venue: ICLR 2025
+  title: Constraint-Conditioned Actor-Critic for Offline Safe Reinforcement Learning
+  authors: Zijian Guo, Weichao Zhou, Shengao Wang, and Wenchao Li
+  summary: Offline safe reinforcement learning when safety thresholds can vary, including thresholds stricter than anything in the dataset.
+  links:
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/CCAC
+
+- venue: NeurIPS 2024
+  title: "Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment"
+  authors: Weichao Zhou and Wenchao Li
+  summary: A framework for task alignment in inverse reinforcement learning, and algorithms for mitigating task-reward misalignment.
+
+- venue: ICML 2024
+  title: Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning
+  authors: Zijian Guo, Weichao Zhou, and Wenchao Li
+  summary: Uses signal temporal logic to state the temporal rules an agent should follow, and a decision transformer to satisfy them offline.
+  links:
+    - label: Code
+      url: https://github.com/BU-DEPEND-Lab/SDT
+
+- venue: TCAD 2023
+  title: "POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems"
+  authors: Yixuan Wang, Weichao Zhou, Jiameng Fan, Zhilu Wang, Jiajun Li, Xin Chen, Chao Huang, Wenchao Li, and Qi Zhu
+  summary: A reachability tool for neural-network controlled systems.
+  links:
+    - label: Tool
+      url: https://github.com/ChaoHuang2018/POLAR_Tool
+
+- venue: ICLR 2022
+  title: Sound and Complete Neural Network Repair with Minimality and Locality Guarantees
+  authors: Feisi Fu and Wenchao Li
+  summary: A repair method for ReLU networks with guarantees on how small and how local the changes are.
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2110.07682

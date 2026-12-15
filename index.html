@@ -1,0 +1,58 @@
+---
+description: The Dependable Computing Laboratory at Boston University develops formal methods and machine learning for safe, reliable, and secure systems.
+---
+
+<div class="hero-bg-wrapper">
+  <img class="hero-bg-art" src="{{ '/assets/images/photonics.png' | relative_url }}" alt="">
+  <div class="hero">
+    <p class="hero-sub">
+      Our research spans many areas of dependable computing. We develop computational proof methods, also called formal methods, and machine learning techniques to aid the construction of safe, reliable, and secure systems.
+    </p>
+    <p class="hero-sub">
+      The <b>Dependable Computing Laboratory</b> is led by Dr. Wenchao Li in the Department of Electrical &amp; Computer Engineering at Boston University. The lab is in PHO 209.
+    </p>
+  </div>
+
+  <div class="hero-image-stacked">
+    <img src="{{ '/assets/images/photonics.png' | relative_url }}" alt="Line drawing of Boston University’s Photonics Center">
+  </div>
+
+  <div class="section section--hero-spacing">
+    <div class="section-label section-label--no-border">Research</div>
+    <div class="research-grid">
+      <a class="research-card research-card--link" href="{{ '/publications/' | relative_url }}">
+        <h3>Formal Methods</h3>
+        <p>Computational proof methods for building systems whose safety, reliability, and security can be argued with precision.</p>
+      </a>
+      <a class="research-card research-card--link" href="{{ '/publications/' | relative_url }}">
+        <h3>Machine Learning</h3>
+        <p>Learning techniques, including neuro-symbolic reasoning, used as tools for scientific and engineering guarantees rather than as a replacement for them.</p>
+      </a>
+      <a class="research-card research-card--link" href="{{ '/publications/' | relative_url }}">
+        <h3>Autonomous Systems</h3>
+        <p>Applications from electronic design automation, through multi-robot systems, to self-driving cars.</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label section-label--no-border">Selected publications</div>
+  <div class="featured-pubs">
+    {% for paper in site.data.highlights limit: 5 %}
+    <div class="pub-item">
+      <div class="pub-venue">{{ paper.venue }}</div>
+      <div class="pub-info">
+        <h4>{{ paper.title }}</h4>
+        <div class="authors">{{ paper.authors }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <a class="view-all-link" href="{{ '/publications/' | relative_url }}">View all publications →</a>
+</div>
+
+<div class="section">
+  <div class="section-label">Support</div>
+  <p class="support-line">NSF · DARPA · ONR · IARPA · Toyota ITC · Intuit · SRI International · Northwestern University · Boston University</p>
+</div>

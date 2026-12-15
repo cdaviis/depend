@@ -1,0 +1,23 @@
+---
+title: Pictures
+description: Photos from the Dependable Computing Laboratory.
+---
+
+<header class="page-header">
+  <h1>Pictures</h1>
+  <p>The lab, from convocation back to the first group photo.</p>
+</header>
+
+<div class="section">
+  <div class="picture-list">
+    {% for photo in site.data.pictures %}
+    <figure>
+      <img src="{{ photo.image | relative_url }}" alt="{{ photo.title }}">
+      <figcaption>
+        <strong>{{ photo.title }}</strong>
+        <span>{{ photo.caption }}</span>
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</div>

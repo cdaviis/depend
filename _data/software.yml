@@ -1,0 +1,27 @@
+- name: Symbol-Invariant Transformer
+  url: https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/
+  blurb: Project page for a Transformer that is invariant to renaming interchangeable tokens.
+- name: GenZ-LTL
+  url: https://bu-depend-lab.github.io/GenZ-LTL/
+  blurb: Zero-shot generalization to arbitrary linear temporal logic requirements.
+- name: HMARL-CBF
+  url: https://bu-depend-lab.github.io/HMARL-CBF/
+  blurb: Hierarchical multi-agent reinforcement learning with control barrier functions.
+- name: CCAC
+  url: https://github.com/BU-DEPEND-Lab/CCAC
+  blurb: Constraint-conditioned actor-critic for offline safe reinforcement learning.
+- name: SDT
+  url: https://github.com/BU-DEPEND-Lab/SDT
+  blurb: Temporal-logic specification-conditioned decision transformer.
+- name: SpecRLBench
+  url: https://github.com/BU-DEPEND-Lab/SpecRLBench
+  blurb: A benchmark for generalization in specification-guided reinforcement learning.
+- name: DBP
+  url: https://github.com/BU-DEPEND-Lab/DBP
+  blurb: A decentralized blocklist protocol for Byzantine resilience in robot swarms.
+- name: AdvIBP
+  url: https://github.com/BU-DEPEND-Lab/AdvIBP
+  blurb: Adversarial training together with provable robustness.
+- name: ReachNN*
+  url: https://github.com/BU-DEPEND-Lab/ReachNNStar
+  blurb: Reachability analysis for neural-network controlled systems.

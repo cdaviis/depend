@@ -1,0 +1,128 @@
+pi:
+  name: Wenchao Li
+  image: /assets/images/people/wenchao.jpg
+  title: Associate Professor
+  role: Principal Investigator
+  email: wenchao@bu.edu
+  phone: "(617) 353-0115"
+  office: "336 Photonics Center"
+  mailing: "8 Saint Mary’s Street, Boston, MA 02215"
+  cv: https://sites.bu.edu/depend/files/2026/02/wenchao-cv-full.pdf
+  scholar: https://scholar.google.com/citations?user=zwA5eokAAAAJ&hl=en
+  bio: >
+    Wenchao Li is an Associate Professor in the Department of Electrical and
+    Computer Engineering at Boston University, with affiliate appointments in
+    Computer Science and Systems Engineering. Before joining BU, he was a
+    computer scientist at SRI International in Menlo Park. He received his
+    Ph.D. in Electrical Engineering and Computer Sciences from the University
+    of California, Berkeley in 2013. His research sits at the intersection of
+    formal methods and machine learning, with a focus on neuro-symbolic
+    reasoning and the safety and trustworthiness of AI-driven autonomous
+    systems. He received the ACM Outstanding Ph.D. Dissertation Award in
+    Electronic Design Automation, the Leon O. Chua Award, and the NSF CAREER
+    Award.
+
+students:
+  - name: H M Sabbir Ahmad
+    image: /assets/images/people/sabbir.jpg
+    role: Ph.D. student, Systems Engineering
+    since: Summer 2022
+    interests: Safe reinforcement learning, optimal control, CPS security
+    note: Co-advised with Christos Cassandras
+    email: sabbir92@bu.edu
+    site: https://sabbirahmad26.github.io/
+    advisor_name: Christos Cassandras
+    advisor_url: https://christosgcassandras.org/
+  - name: Zijian Guo
+    image: /assets/images/people/zijian.jpg
+    role: Ph.D. student, Systems Engineering
+    since: Fall 2023
+    interests: Safe reinforcement learning, formal methods, neural-symbolic reasoning
+    email: zjguo@bu.edu
+    site: https://ja4822.github.io/zijianguo.github.io/
+  - name: Chenyu Wang
+    image: /assets/images/people/chenyu.jpg
+    role: Ph.D. student, Electrical & Computer Engineering
+    since: Fall 2023
+    interests: Explainable AI, uncertainty quantification, vision-language models
+    note: Co-advised with Kayhan Batmanghelich
+    email: chyuwang@bu.edu
+    site: https://saltcoffeeee.github.io/
+    advisor_name: Kayhan Batmanghelich
+    advisor_url: https://www.batman-lab.com/
+  - name: İlker Işık
+    image: /assets/images/people/ilker.jpg
+    role: Ph.D. student, Electrical & Computer Engineering
+    since: Fall 2025
+    interests: Machine learning, formal methods, neuro-symbolic AI
+    email: iilker@bu.edu
+    site: https://necrashter.github.io/
+
+phd_alumni:
+  - name: Jiameng Fan
+    years: Fall 2017 – Summer 2022
+    site: https://www.jiamengf.com/
+    dissertation: Towards Provable Safe and Robust Learning-Enabled Systems
+    dissertation_url: https://open.bu.edu/handle/2144/45052
+    next: Software Engineer at Google
+  - name: Kacper Wardega
+    years: Fall 2017 – Summer 2023
+    site: https://kwardega.com/
+    dissertation: Securing Multi-Robot Systems with Inter-Robot Observations and Accusations
+    dissertation_url: https://open.bu.edu/handle/2144/46256
+    next: Security Machine Learning Researcher at Stellar Cyber
+  - name: Feisi Fu
+    years: Fall 2019 – Spring 2024
+    site: https://fufeisi.github.io/
+    dissertation: "Neural Network Editing: Algorithms and Applications"
+    dissertation_url: https://open.bu.edu/handle/2144/48849
+    next: Machine Learning Engineer at TikTok
+  - name: Weichao Zhou
+    years: Fall 2018 – Summer 2024
+    site: https://sites.google.com/view/zwc662/
+    dissertation: Specification-Guided Imitation Learning
+    dissertation_url: https://open.bu.edu/handle/2144/49257
+    next: Postdoc at MIT, then Applied Scientist at Amazon
+  - name: Panagiota Kiourti
+    years: Fall 2018 – Summer 2024
+    site: https://pkiourti.github.io/
+    dissertation: Enhancing Deep Learning Security through Explainability and Robustness
+    dissertation_url: https://open.bu.edu/handle/2144/49247
+    next: Senior Software Engineer at Carbon
+
+masters: >
+  Sauman Raaj Aarthi Ganesh Vetrivel (M.S. Robotics & Autonomous Systems, 2025–2026).
+  Yuhao Zhou (M.S. ECE, 2020), later a Ph.D. student at Northeastern University.
+  Xiaoyue Wang (M.S. ECE, 2016–2018), Software Engineer at ChaveTech.
+  Zuhayr Raghib (M.S. ECE, 2017–2018), AI Engineer Intern at DeepBrain Chain.
+  Akash Mehta (M.S. ECE, 2017–2018), Software Engineer at Cerner.
+  Hongchen Guo (M.S. ECE, 2016–2017), Software Development Engineer at Amazon.
+  Yaqin Huang (M.S. ECE, 2016–2017), eDrawings R&D Development Engineer at SolidWorks.
+  Qifan He (M.S. ECE, 2017), Software Engineer at Bloomberg.
+
+undergraduates: >
+  Nyugen Nyugen (CS & Physics), Zean Wan (ECE), Jilin Zheng (ECE),
+  Sienna Chien (ECE), Samuel Keamy (ECE), Pree Simphilphan (ECE),
+  William Fang (CS), Merna Alghannam (CS), Michael Aliberti (ECE),
+  Zhiyuan Liu (ECE), Madiul Chowdhury (ECE), Quinn Meurer (ECE).
+
+high_school:
+  - name: Peilun Li
+    detail: RISE Program, Summer 2026
+  - name: Abdullah Khaled
+    detail: RISE Program, Summer 2026
+  - name: Tarang Gaddam
+    detail: RISE Program, Summer 2023
+    next: Mechanical Engineering at UCLA
+  - name: Andy Cheng
+    detail: RISE Program, Summer 2022
+    next: Computer Engineering at Yale University
+  - name: Nashita Rahman
+    detail: RISE Program, Summer 2019
+    next: Computer Science at Columbia University
+  - name: Edward Yang
+    detail: RISE Program, Summer 2018
+    next: Computer Science at the University of California, San Diego
+  - name: Eddie Hew
+    detail: RISE Program, Summer 2017
+    next: Computer Science at Cornell University
