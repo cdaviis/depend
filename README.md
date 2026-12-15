@@ -2,7 +2,11 @@
 
 Jekyll site for [Dr. Wenchao Li](https://sites.bu.edu/depend)’s Dependable Computing Laboratory at Boston University.
 
-Pushes to `main` build and deploy with `.github/workflows/pages.yml`. The live site is [cdaviis.github.io/depend](https://cdaviis.github.io/depend/).
+This copy is not published. GitHub Pages on this personal account is turned off, because the public address would be `cdaviis.github.io`.
+
+Publish from a GitHub account or organization the lab owns, or from a hostname the lab controls. A project site’s address is `https://<owner>.github.io/<repository>/`, and `baseurl` in `_config.yml` has to match that path. The lab organization [BU-DEPEND-Lab](https://github.com/BU-DEPEND-Lab) would serve the site at `bu-depend-lab.github.io`, which is separate from this personal account. A university hostname can be added as a custom domain on that site. The existing lab site is [sites.bu.edu/depend](https://sites.bu.edu/depend).
+
+The Pages workflow in `.github/workflows/pages.yml` is disabled. Turn it on only after the repository lives under the publishing owner.
 
 ## Structure
 
